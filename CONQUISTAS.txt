@@ -1,0 +1,20 @@
+no_mercy_demo_01 | bronze | Primeiro round — Inicie uma partida da demo.
+no_mercy_demo_02 | bronze | Limpa-ruas — Derrote 5 inimigos em uma partida encerrada.
+no_mercy_demo_03 | bronze | Sequência de golpes — Faça um combo de 5 acertos.
+no_mercy_demo_04 | bronze | Rei do Cais — Derrote Dante e encerre a partida.
+no_mercy_demo_05 | bronze | Noite vencida — Conclua a fase 1.
+no_mercy_demo_06 | bronze | Chama ascendente — Conclua a fase 1 do início ao fim em solo com Kael.
+no_mercy_demo_07 | bronze | Órbita violeta — Conclua a fase 1 do início ao fim em solo com Mira.
+no_mercy_demo_08 | bronze | Tremor de impacto — Conclua a fase 1 do início ao fim em solo com Téo.
+no_mercy_demo_09 | bronze | Pulso iônico — Conclua a fase 1 do início ao fim em solo com Rin.
+no_mercy_demo_10 | bronze | Dupla imbatível — Conclua a fase 1 do início ao fim em 2P co-op local.
+no_mercy_demo_11 | bronze | Treino concluído — Conclua a fase 1 do início ao fim na dificuldade Treino.
+no_mercy_demo_12 | silver | Combo de respeito — Faça um combo de 10 acertos.
+no_mercy_demo_13 | silver | Cem nocautes — Derrote 100 inimigos acumulados em partidas encerradas.
+no_mercy_demo_14 | silver | Dono da noite — Conclua 3 partidas do início ao fim.
+no_mercy_demo_15 | silver | Espírito arcade — Conclua a fase 1 do início ao fim na dificuldade Arcade.
+no_mercy_demo_16 | silver | Pontuação de ouro — Ganhe 5.000 pontos em uma única partida encerrada.
+no_mercy_demo_17 | gold | Sem misericórdia — Conclua a fase 1 do início ao fim na dificuldade Intenso.
+no_mercy_demo_18 | gold | Quarteto da pesada — Conclua a fase 1 do início ao fim em solo com os quatro lutadores.
+no_mercy_demo_19 | gold | Lenda do cais — Conclua 8 partidas do início ao fim.
+no_mercy_demo_20 | pixel | No Mercy Tonight — Desbloqueie todas as outras 19 medalhas da demo.
