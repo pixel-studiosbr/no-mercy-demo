@@ -201,7 +201,7 @@ function rand(a=0,b=1){rng=(Math.imul(rng,1664525)+1013904223)>>>0;return a+(rng
 function safeGet(k,f){try{const v=localStorage.getItem('pixel.no-mercy-demo.save:'+k);return v===null?f:JSON.parse(v)}catch{return f}}
 function safeSet(k,v){try{localStorage.setItem('pixel.no-mercy-demo.save:'+k,JSON.stringify(v))}catch{}}
 let selected=clamp(Number(safeGet('selected',0))||0,0,3),selected2=clamp(Number(safeGet('selected2',1))||1,0,3),numPlayers=clamp(Number(safeGet('numPlayers',1))||1,1,2),menuPick=0,playersModeManual=false,best=Number(safeGet('best',0))||0;
-let soundOn=Boolean(safeGet('sound',true)),snesFilter=Boolean(safeGet('snes',true)),coarse=matchMedia('(pointer:coarse), (any-pointer:coarse)').matches || (window.navigator?.maxTouchPoints||0)>0;
+let soundOn=Boolean(safeGet('sound',true)),snesFilter=Boolean(safeGet('snes',true)),coarse=(/Android|iPhone|iPad|iPod|Windows Phone|IEMobile|Mobile/i.test(navigator.userAgent)||navigator.userAgentData?.mobile===true||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1));
 let mode='title',ready=false,p=null,players=[],game=null,lastTime=0,accumulator=0,time=0,menuTime=0,uid=0;
 const images={},art={players:[],enemies:{},props:{},bg:[]};
 let renderScale=1;
